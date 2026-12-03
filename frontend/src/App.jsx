@@ -309,6 +309,7 @@ async function matchResume() {
           </div>
 
         </section>
+
       )}
 
     </div>
@@ -326,6 +327,7 @@ async function matchResume() {
     setUploadLoading(true);
     setUploadError("");
     setResumeText("");
+    
 
     try {
       const formData = new FormData();
