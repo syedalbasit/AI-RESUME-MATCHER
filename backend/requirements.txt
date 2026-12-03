@@ -1,0 +1,6 @@
+
+fastapi[standard]
+google-genai
+python-dotenv
+pypdf
+python-docx
